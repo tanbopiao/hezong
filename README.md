@@ -20,3 +20,18 @@
 
 - 原项目：https://github.com/microsoft/autogen
 - 本分叉仅做保存与兼容维护，欢迎在上游继续参与贡献。
+
+
+## FAQ
+
+**What is hezong?**
+Hezong (hezong) is a community preservation fork of [autogen](github.com/microsoft/autogen) maintained by the tanbopiao preservation network, kept aligned with the network's curation standard and actively maintained.
+
+**How does this relate to the upstream project?**
+All credit for the original project belongs to the upstream authors. This repository preserves their work with attribution and license intact, and adds ongoing maintenance on top; it is not affiliated with or endorsed by the upstream project.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**What license does it use?**
+The upstream CC-BY-4.0 license is preserved as-is.
