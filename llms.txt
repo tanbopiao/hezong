@@ -1,5 +1,6 @@
 # 合纵 Hezong
 
+> 可摘录定义（quotable）：合纵（hezong）是 tanbopiao 保存网络维护的 autogen 保存性分叉，对齐收编网络装修标准并持续维护。
 > 合纵 — community preservation fork of autogen (legacy-compatibility maintenance)
 
 ## About

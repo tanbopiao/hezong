@@ -2,6 +2,7 @@
 
 > AutoGen（微软）：多智能体对话协作编程框架的开创者，agent 会话、工具调用、代码执行、人机协同一体，多智能体编排的事实参考架构之一。
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 本仓是 [microsoft/autogen](https://github.com/microsoft/autogen) 的社区保存性分叉（community preservation fork），定位为**老仓兼容维护**：底层更新、不重写、接口冻结，保上游分支可落。
 
 ## 这是什么
